@@ -1,0 +1,6 @@
+{
+  "name": "Ritma Care",
+  "description": "Aplikasi Klinik Kesehatan Ritma Care untuk mengelola data pasien, obat, dan laporan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
